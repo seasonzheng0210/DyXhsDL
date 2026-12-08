@@ -77,6 +77,27 @@ class BgWebViewParser(private val appContext: Context) {
         /** 硬失败原因（主文档加载失败 / 渲染进程被回收），非空时优先作为失败归因。 */
         @Volatile
         var hardFail: String? = null
+
+        // region 数据接口归因（v3.4.0）
+        /**
+         * 页面真实发出的作品数据接口路径（去 query）。由 [WebViewClient.shouldInterceptRequest]
+         * 采集——XHR/fetch 同样走这里，比 JS 钩子更不易漏（注入时机晚也能抓到）。
+         * 空集 = 页面压根没请求数据接口 → 登录墙/JSVM 验证页；非空 = 请求发了但响应被拒。
+         */
+        val apiPaths: MutableSet<String> = Collections.synchronizedSet(LinkedHashSet())
+
+        /** JS 侧诊断串（`window.__dyDiag()`：请求清单 + 响应码/长度），未命中时回读。 */
+        @Volatile
+        var diagText: String = ""
+
+        /** 记录一条数据接口路径（去协议域名与 query，最多 8 条）。 */
+        fun noteApiPath(u: String) {
+            try {
+                if (apiPaths.size >= 8) return
+                val p = u.substringBefore('?').replace(Regex("^https?://[^/]+"), "")
+                if (p.isNotEmpty()) apiPaths.add(p.take(48))
+            } catch (_: Exception) {}
+        }
         // endregion
     }
 
@@ -162,14 +183,23 @@ class BgWebViewParser(private val appContext: Context) {
     /** 最近一次 [parse] 的失败原因；成功或尚未解析时为空串。 */
     fun lastFailReason(): String = lastFailReason
 
-    /** 把会话状态汇总成一句可诊断的失败原因（v3.2.5）。 */
+    /** 把会话状态汇总成一句可诊断的失败原因（v3.2.5 / v3.4.0 加数据接口归因）。 */
     private fun buildFailReason(session: Session): String {
         session.hardFail?.let { return it }
-        return when {
+        val why = when {
             session.pageFinishedAt == 0L -> "页面在超时前未加载完成（可能网络不可达/该域名被拦截）"
             !session.sawAnyCandidate -> "页面已加载但未产出任何媒体候选（疑似抖音风控页/登录墙）"
             else -> "页面已加载且出现过候选，但未凑齐可用媒体（疑似提取器选择器失配）"
         }
+        // v3.4.0：把「页面到底有没有发数据请求」和「发了之后响应码是多少」一并带上。
+        // 2026-12 抖音分享链接全败时，旧文案只有一句「未取到媒体」，无法区分登录墙与签名失效。
+        val api = if (session.apiPaths.isEmpty()) {
+            "页面未发出任何作品数据接口请求"
+        } else {
+            "页面API=" + session.apiPaths.joinToString(",")
+        }
+        val diag = if (session.diagText.isBlank()) "" else "；JS=" + session.diagText.take(240)
+        return "$why；$api$diag"
     }
 
     /** 串行复用的单 WebView；只在主线程访问。 */
@@ -811,6 +841,27 @@ class BgWebViewParser(private val appContext: Context) {
                 if (source == "douyin") injectJs(view, "abogus.js")
             }
 
+            /**
+             * v3.4.0：采集页面真实发出的作品数据接口（XHR/fetch 也会走这里）。
+             * JS 钩子可能因注入时机偏晚漏掉首批请求，这一层是兜底观测；不做任何改写，返回 null 走默认。
+             */
+            override fun shouldInterceptRequest(
+                view: WebView?,
+                request: android.webkit.WebResourceRequest?
+            ): android.webkit.WebResourceResponse? {
+                runCatching {
+                    val u = request?.url?.toString()
+                    if (!u.isNullOrBlank() && (
+                            u.contains("/aweme/v1/") || u.contains("/web/api/") ||
+                                u.contains("aweme/detail") || u.contains("aweme/post")
+                            )
+                    ) {
+                        session.noteApiPath(u)
+                    }
+                }
+                return null
+            }
+
             override fun onPageFinished(view: WebView?, url: String?) {
                 Log.d(TAG, "onPageFinished: ${url?.takeLast(60)}")
                 // 记首次就绪时间：失败归因与「无候选早退」都依赖它（v3.2.5）
@@ -940,6 +991,18 @@ class BgWebViewParser(private val appContext: Context) {
                     val images = (jsImages + session.imageUrls)
                         .filter { it.startsWith("http") && !it.endsWith(".m3u8") }
                         .distinct()
+                    // v3.4.0：抖音未命中时回读 JS 诊断串（页面实际发出的接口 + 响应码/长度），
+                    // 失败文案里带上它，下一轮用户日志就能直接分辨「登录墙」与「签名失效」。
+                    if (source == "douyin" && videos.isEmpty() && images.isEmpty()) {
+                        runCatching {
+                            wv.evaluateJavascript("(window.__dyDiag&&window.__dyDiag())||''") { d ->
+                                val t = runCatching {
+                                    org.json.JSONObject("{\"d\":${d ?: "\"\""}}").optString("d")
+                                }.getOrDefault("")
+                                if (t.isNotBlank() && t != "{}") session.diagText = t
+                            }
+                        }
+                    }
                     // 快手滑动流（subBiz=BROWSE_SLIDE_PHOTO）落地页会自动连播跳到其它作品：
                     // 直链 clientCacheKey={photoId}_b.mp4 含原作品 id，按 id 过滤锁定原作品，
                     // 避免「点了 A 下了 B」。弹性回退：若 WebView 仍停在目标作品页（未跳走），

@@ -209,6 +209,16 @@
             }
         }
 
+        // 2.5) 新增（v3.4.0）：扫描 web_inject.js 缓存的 API 原始响应体。
+        // 抖音现在把播放数据交给页面自己的签名 XHR/fetch 异步拉取——SSR 壳（_ROUTER_DATA）里没有、
+        // 全局变量里也没有；这些响应原文是 detail 直调被 403 之后唯一还能拿到 play_addr / images 的地方。
+        try {
+            var dyBodies = window.__dyBodies || [];
+            for (var bi = 0; bi < dyBodies.length; bi++) {
+                try { walk(JSON.parse(dyBodies[bi].t), 0); } catch (e) {}
+            }
+        } catch (e) {}
+
         // 3) 兜底：扫描页面 <video> 元素（视频，归入视频侧）
         var vids = document.querySelectorAll('video');
         for (var m = 0; m < vids.length; m++) {
@@ -237,8 +247,13 @@
         }
 
         if (content.title && !content.content) content.content = content.title;
+        // v3.4.0：带上 web_inject.js 的诊断串（页面实际发出的 API 请求 + 响应码），
+        // 供 Kotlin 侧在失败时拼进 lastFailReason —— 下次日志能直接看出是「页面没发请求」
+        // 还是「发了但 403/空」，不用再靠猜。
+        var diag = '';
+        try { if (typeof window.__dyDiag === 'function') diag = window.__dyDiag(); } catch (e) {}
         console.log('=== Douyin Extractor === videos=' + videoUrls.length + ' images=' + imageUrls.length + ' title="' + content.title + '"');
-        return { urls: videoUrls, image_urls: imageUrls, content: content };
+        return { urls: videoUrls, image_urls: imageUrls, content: content, diag: diag };
     } catch (e) {
         console.error('Douyin extractor error: ' + e);
         return { urls: [], image_urls: [], content: { content: '' } };
