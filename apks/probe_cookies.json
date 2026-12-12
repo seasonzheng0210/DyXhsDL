@@ -1,0 +1,122 @@
+[
+  {
+    "name": "acw_tc",
+    "value": "0a00d67b17926593444512587e298bbf14b5b19dbf12b0ec3bedaf25d5dcad",
+    "domain": "www.xiaohongshu.com",
+    "path": "/",
+    "expires": 1792661136.490655,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "abRequestId",
+    "value": "ad686c22-f2c8-591b-bb98-4c5d3f551715",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1824195336.491416,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "ets",
+    "value": "1792659336990",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1795251336.990776,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "webBuild",
+    "value": "6.57.7",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": -1,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "xsecappid",
+    "value": "xhs-pc-web",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1824195337,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "loadts",
+    "value": "1792659337041",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1824195337,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "a1",
+    "value": "1a162d2af57m98qpuszf5wcwp0o329j262giy1fvu50000212084",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1824195337,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "webId",
+    "value": "4536cbb0725657251f454d95d727a4ad",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1824195337,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "websectiga",
+    "value": "2a3d3ea002e7d92b5c9743590ebd24010cf3750ff3af8029153751e41a6af4a3",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1792918537,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "sec_poison_id",
+    "value": "6d04c84b-8d68-4d9f-adb9-548407d35c70",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1792659942,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "web_session",
+    "value": "030037adea9be5708577dd89a12d4a2e914df8",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1824195337.447675,
+    "httpOnly": true,
+    "secure": false,
+    "sameSite": "Lax"
+  },
+  {
+    "name": "gid",
+    "value": "y0yKJfJfSqKJy0yKJfJ0iJyi2W6jYAU7Mui2kh7ESEU8l328qJjVJv888JyJ8Y48Kj4ySKqf",
+    "domain": ".xiaohongshu.com",
+    "path": "/",
+    "expires": 1827219340.566456,
+    "httpOnly": false,
+    "secure": false,
+    "sameSite": "Lax"
+  }
+]

@@ -564,6 +564,12 @@ class BgWebViewParser(private val appContext: Context) {
                     sniffSession = session
                     val startedAt = System.currentTimeMillis()
                     var finished = false
+                    // ---- 翻页收集状态（v3.4.1）----
+                    // 登录态下页面每页 18 条、has_more=1，靠滚动会继续发下一页（实测 t8s 已见 post=2、
+                    // relayed=36）；旧逻辑「拿到首屏即收口」只留 18 条，是「登录了仍只能下首屏」的真因。
+                    var lastCount = 0
+                    var lastGrowAt = startedAt
+                    var lastScrollAt = 0L
                     val finish: () -> Unit = {
                         if (!finished) {
                             finished = true
@@ -582,27 +588,54 @@ class BgWebViewParser(private val appContext: Context) {
                             }
                         }
                     }
-                    // 轮询：拿到首屏即返回（匿名上限一页，再等无意义）；
-                    // 已登录账号可能翻页，故给它到预算耗尽前的多次机会
+                    // 轮询（v3.4.1 改为「翻页收集」）：
+                    //  ① 未命中：等预算耗尽；
+                    //  ② 命中后**不再立即收口**，改为驱动页面滚动催它发下一页，边收边等：
+                    //     收口条件（任一）—— ① 已凑够 totalCount；② 连续 PAGE_STALL_MS 无新增（页面
+                    //     不肯再加载了）；③ 翻页阶段超过 PAGINATE_CAP_MS（不让用户干等）。
+                    //  ★ 旧逻辑是「items 非空即 finish」，注释写着「已登录可能翻页，给它到预算耗尽前
+                    //    的多次机会」，但代码从没给过——登录/未登录都只拿到首屏 18 条。
                     val poll: Runnable = object : Runnable {
                         override fun run() {
                             if (finished) return
-                            if (session.items.isNotEmpty()) {
-                                // 等作者档案（totalCount）落地再收口：实测档案请求先于 post 返回，
-                                // 故正常情况下零额外延迟；万一没来，最多多等 [PROFILE_GRACE_MS]。
-                                val firstAt = session.firstItemAt
-                                if (session.totalCount > 0 || firstAt == 0L ||
-                                    System.currentTimeMillis() - firstAt >= PROFILE_GRACE_MS
-                                ) {
-                                    Log.i(TAG, "sniff 首屏命中 ${session.items.size} 条（共 ${session.totalCount}），提前返回")
+                            val now = System.currentTimeMillis()
+                            if (session.items.isEmpty()) {
+                                if (now - startedAt >= budgetMs) {
+                                    Log.w(TAG, "sniff 预算耗尽(${budgetMs}ms) 未嗅到作品 log=${session.logs.toList().joinToString(" ; ")}")
                                     finish()
+                                    return
                                 }
+                                mainHandler.postDelayed(this, SNIFF_POLL_MS)
                                 return
                             }
-                            if (System.currentTimeMillis() - startedAt >= budgetMs) {
-                                Log.w(TAG, "sniff 预算耗尽(${budgetMs}ms) 未嗅到作品 log=${session.logs.toList().joinToString(" ; ")}")
+                            // ---- 首屏已到：进入翻页收集 ----
+                            if (session.items.size != lastCount) {
+                                lastCount = session.items.size
+                                lastGrowAt = now
+                            }
+                            // 等作者档案（totalCount）落地的一小段窗口，避免「共 0 条」误判达标
+                            val total = session.totalCount
+                            val metTotal = total > 0 && lastCount >= total
+                            val profiled = total > 0 ||
+                                now - session.firstItemAt >= PROFILE_GRACE_MS
+                            val stalled = profiled && now - lastGrowAt >= PAGE_STALL_MS
+                            val capped = now - startedAt >= PAGINATE_CAP_MS
+                            if (metTotal || stalled || capped) {
+                                Log.i(TAG, "sniff 收口 items=$lastCount total=$total " +
+                                    "metTotal=$metTotal stalled=$stalled capped=$capped " +
+                                    "hasMore=${session.hasMore} 用时${now - startedAt}ms")
                                 finish()
                                 return
+                            }
+                            // 催下一页：抖音主页是无限滚动，滚动即触发页面自己发 post 请求
+                            // （签名由页面 secsdk 现算，我们只旁观，不重算任何参数）
+                            if (now - lastScrollAt >= PAGE_SCROLL_INTERVAL_MS) {
+                                lastScrollAt = now
+                                val wv = webView
+                                if (wv != null) {
+                                    runCatching { wv.evaluateJavascript(PAGE_SCROLL_JS, null) }
+                                        .onFailure { Log.w(TAG, "sniff 滚动注入失败: ${it.message}") }
+                                }
                             }
                             mainHandler.postDelayed(this, SNIFF_POLL_MS)
                         }
@@ -1173,5 +1206,43 @@ class BgWebViewParser(private val appContext: Context) {
         private const val SNIFF_VIEW_H = 900
         /** 首条作品落地后，额外等作者档案接口（aweme_count）的收口窗口。 */
         private const val PROFILE_GRACE_MS = 2_500L
+
+        // ---- v3.4.1 抖音主页翻页收集（实测：登录态每页 18 条、has_more=1、共 65 条）----
+        /** 翻页阶段「连续无新增」的收口静默窗：滚到底 + 页面加载完仍不涨即认定没更多。 */
+        private const val PAGE_STALL_MS = 3_500L
+        /** 翻页阶段总时限（自 sniff 开始计）：超时无论收了多少都收口，避免用户干等。 */
+        private const val PAGINATE_CAP_MS = 30_000L
+        /** 催加载的滚动节流间隔（别滚太急，避免把页面滚到风控/丢弃渲染）。 */
+        private const val PAGE_SCROLL_INTERVAL_MS = 2_200L
+
+        /**
+         * 催「加载更多」的滚动脚本。
+         *
+         * 抖音 PC 主页是无限滚动（虚拟列表 + IntersectionObserver），离屏 WebView 的
+         * 可见区只有 1440×900，不滚就永远不会请求第 2 页之后。这里做三件事：
+         *  1. 滚 `document.scrollingElement`（标准路径）；
+         *  2. 扫描所有 `scrollHeight > clientHeight + 200` 的容器，批量滚到底
+         *     （抖音实际把列表放在内层 div，标准路径无效）；
+         *  3. 补一次 `wheel` 事件，兜底只认用户手势的懒加载实现。
+         * 全程 try/catch，任何异常都不得影响页面自身逻辑。
+         */
+        private const val PAGE_SCROLL_JS = """
+(function () {
+  try {
+    var el = document.scrollingElement || document.documentElement;
+    if (el) el.scrollTop = el.scrollHeight;
+    var all = document.querySelectorAll('div, section, main');
+    for (var i = 0; i < all.length; i++) {
+      var e = all[i];
+      try {
+        if (e.scrollHeight > e.clientHeight + 200 && e.clientHeight > 200) e.scrollTop = e.scrollHeight;
+      } catch (x) {}
+    }
+    window.scrollTo(0, document.body.scrollHeight);
+    var t = document.elementFromPoint(window.innerWidth / 2, window.innerHeight - 20) || document.body;
+    t.dispatchEvent(new WheelEvent('wheel', { deltaY: 6000, bubbles: true, cancelable: true }));
+  } catch (e) {}
+})();
+"""
     }
 }

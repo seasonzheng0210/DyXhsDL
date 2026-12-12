@@ -1398,8 +1398,18 @@ class MainActivity : ComponentActivity() {
                             "total" to totalCount.toString(), "hasMore" to hasMore.toString())
                     )
                     // 匿名上限提示：实测服务端对未登录只返回首屏 21 条（页面显示「登录后查看更多作品」）
+                    // ★v3.4.1：登录态下改口「可再解析一次补齐」，否则已登录用户会被这句误导
+                    val dyLoggedIn = com.neoruaa.xhsdn.web.DouyinSession.hasLogin()
+                    Log.i("DyHomepage", "解析完成 provider=$provider items=${items.size} total=$totalCount " +
+                        "hasMore=$hasMore loggedIn=$dyLoggedIn")
                     if (totalCount > 0 && items.size < totalCount) {
-                        showToast(getString(R.string.home_preview_partial, items.size, totalCount))
+                        showToast(
+                            getString(
+                                if (dyLoggedIn) R.string.home_preview_partial_logged_in
+                                else R.string.home_preview_partial,
+                                items.size, totalCount
+                            )
+                        )
                     } else if (hasMore) {
                         // 档案接口没取到总数时降级文案，避免出现「共 0 条」
                         showToast(getString(R.string.home_preview_partial_unknown, items.size))
@@ -4234,18 +4244,25 @@ private fun HomepagePage(
                             )
                             // 匿名截断常驻提示：toast 会消失，这里保证用户不会误以为
                             // 「作者只有这十几个作品」。总数来自 profile 接口，取不到则降级文案。
+                            // ★v3.4.1：登录态下不能再说「登录后可下载更多」——用户明明已登录，
+                            //   这条文案会让人以为登录没生效（真机踩过）。改为「可重新解析补齐」。
                             val truncated = p.allItems.isNotEmpty() &&
                                 (p.totalCount > p.allItems.size || (p.totalCount == 0 && p.allItems.size <= 21))
                             if (truncated) {
                                 Spacer(modifier = Modifier.height(4.dp))
                                 // 文案按平台分流：原来小红书也显示「登录抖音后可下载更多」
                                 val isXhs = p.platform == "xhs"
+                                val dyLoggedIn = !isXhs && remember { com.neoruaa.xhsdn.web.DouyinSession.hasLogin() }
                                 Text(
                                     text = when {
                                         isXhs && p.totalCount > p.allItems.size ->
                                             stringResource(R.string.home_preview_truncated_hint_xhs, p.totalCount, p.allItems.size)
                                         isXhs ->
                                             stringResource(R.string.home_preview_truncated_hint_xhs_unknown, p.allItems.size)
+                                        dyLoggedIn && p.totalCount > p.allItems.size ->
+                                            stringResource(R.string.home_preview_truncated_hint_logged_in, p.totalCount, p.allItems.size)
+                                        dyLoggedIn ->
+                                            stringResource(R.string.home_preview_truncated_hint_logged_in_unknown, p.allItems.size)
                                         p.totalCount > p.allItems.size ->
                                             stringResource(R.string.home_preview_truncated_hint, p.totalCount, p.allItems.size)
                                         else ->

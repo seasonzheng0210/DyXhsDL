@@ -1,0 +1,756 @@
+--------- beginning of main
+10-21 16:50:06.499 E/SmsApplication(  962): com.google.android.apps.messaging lost android:read_cell_broadcasts:  (fixing)
+10-21 16:50:06.503 E/IPCThreadState(  572): Binder transaction failure. id: 1034504, BR_*: 29189, error: -22 (Invalid argument)
+10-21 16:50:06.506 W/Process (  572): Unable to open /proc/5160/status
+10-21 16:50:06.506 D/ControlsListingControllerImpl(  805): ServiceConfig reloaded, count: 0
+--------- beginning of system
+10-21 16:50:06.526 V/WindowManagerShell(  805): Track 0 became idle
+10-21 16:50:06.527 V/WindowManagerShell(  805): All active transition animations finished
+10-21 16:50:06.528 W/Looper  (  805): Slow dispatch took 50ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@c61d021 m=0
+10-21 16:50:06.530 W/UserManagerService(  572): Requested status bar icon for non-badged user 0
+10-21 16:50:06.531 W/UserManagerService(  572): Requested status bar icon for non-badged user 0
+10-21 16:50:06.547 E/BpTransactionCompletedListener(  449): Failed to transact (-32)
+10-21 16:50:06.549 D/ActivityManager(  572): sync unfroze 4935 com.google.android.apps.wellbeing for 7
+10-21 16:50:06.566 W/ContentProviderHelper(  572): Slow operation: 51ms so far, now at getContentProviderImpl: done!
+10-21 16:50:06.577 E/CellBroadcastUtils(  962): getDefaultCellBroadcastReceiverPackageName: no package found
+10-21 16:50:06.580 I/TopTaskTracker( 1081): onTaskRemoved: taskId=15
+10-21 16:50:06.581 I/TopTaskTracker( 1081): onTaskRemoved: taskId=15
+10-21 16:50:06.584 W/AppOpService(  572): Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_SMS, mode = allow, callingUid = 1001, oldMode = allow
+10-21 16:50:06.591 W/AppOpService(  572): Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_SMS, mode = allow, callingUid = 1001, oldMode = allow
+10-21 16:50:06.592 W/AppOpService(  572): Ignored setUidMode call for runtime permission app op: uid = 1001, code = RECEIVE_WAP_PUSH, mode = allow, callingUid = 1001, oldMode = allow
+10-21 16:50:06.595 W/AppOpService(  572): Ignored setUidMode call for runtime permission app op: uid = 1001, code = SEND_SMS, mode = allow, callingUid = 1001, oldMode = allow
+10-21 16:50:06.596 W/AppOpService(  572): Ignored setUidMode call for runtime permission app op: uid = 1001, code = READ_CELL_BROADCASTS, mode = allow, callingUid = 1001, oldMode = allow
+10-21 16:50:06.612 D/ImsResolver(  962): maybeAddedImsService, packageName: com.neoruaa.douyinxhs
+10-21 16:50:06.631 D/ActivityThread( 4935): Package [com.neoruaa.douyinxhs] reported as REPLACED, but missing application info. Assuming REMOVED.
+10-21 16:50:06.639 D/ActivityManager(  572): sync unfroze 1544 com.google.android.gms for 6
+10-21 16:50:06.640 D/ActivityThread( 1544): Package [com.neoruaa.douyinxhs] reported as REPLACED, but missing application info. Assuming REMOVED.
+10-21 16:50:06.686 D/ActivityThread(  962): Package [com.neoruaa.douyinxhs] reported as REPLACED, but missing application info. Assuming REMOVED.
+10-21 16:50:06.691 W/system_server(  572): Long monitor contention with owner appscheduling.default (658) at boolean com.android.server.job.JobSchedulerService.isBatteryCharging()(JobSchedulerService.java:5512) waiters=0 in void com.android.server.job.controllers.ComponentController.updateComponentStateForPackage(int, java.lang.String) for 163ms
+10-21 16:50:06.698 W/Looper  (  572): Slow dispatch took 173ms main h=android.app.ActivityThread$H c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@f2faa90 m=0
+10-21 16:50:06.711 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:06.719 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:06.741 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:06.781 I/PermissionControllerServiceImpl( 1177): Updating user sensitive for uid 10210
+10-21 16:50:06.796 W/ActivityTaskManager(  572): callingPackage for (uid=2000, pid=5520) has no WPC
+10-21 16:50:06.804 W/OptProp (  572): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_OVERRIDE
+10-21 16:50:06.804 W/OptProp (  572): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_USER_ASPECT_RATIO_FULLSCREEN_OVERRIDE
+10-21 16:50:06.806 W/OptProp (  572): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_ORIENTATION_OVERRIDE
+10-21 16:50:06.809 V/GrammaticalInflectionUtils(  572): AttributionSource: AttributionSource { uid = 10210, packageName = null, attributionTag = null, token = android.os.Binder@f52cb53, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+10-21 16:50:06.820 W/OptProp (  572): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_RESIZEABLE_ACTIVITY_OVERRIDES
+10-21 16:50:06.824 W/OptProp (  572): Cannot read opt property android.window.PROPERTY_COMPAT_ALLOW_MIN_ASPECT_RATIO_OVERRIDE
+10-21 16:50:06.873 I/resolv  (  377): GetAddrInfoHandler::run: {101 786533 101 983141 10143 0}
+10-21 16:50:06.877 I/resolv  (  377): res_nmkquery: (QUERY, IN, AAAA)
+10-21 16:50:06.877 I/resolv  (  377): res_nmkquery: (QUERY, IN, A)
+10-21 16:50:06.878 I/resolv  (  377): resolv_cache_lookup: FOUND IN CACHE entry=0x71b12ca323b0
+10-21 16:50:06.878 I/resolv  (  377): doQuery: rcode=0, ancount=8, return value=502
+10-21 16:50:06.878 I/resolv  (  377): resolv_cache_lookup: FOUND IN CACHE entry=0x71b1dca32350
+10-21 16:50:06.879 I/resolv  (  377): doQuery: rcode=0, ancount=8, return value=422
+10-21 16:50:06.880 D/TrafficStats( 1544): tagSocket(83) with statsTag=0x20004901, statsUid=10143
+10-21 16:50:06.882 D/TrafficStats( 1544): tagSocket(6) with statsTag=0x20003000, statsUid=-1
+10-21 16:50:06.890 V/BackupManagerConstants(  572): getFullBackupIntervalMilliseconds(...) returns 86400000
+10-21 16:50:06.890 V/BackupManagerConstants(  572): getFullBackupRequiredNetworkType(...) returns 2
+10-21 16:50:06.892 V/BackupManagerConstants(  572): getFullBackupRequireCharging(...) returns true
+10-21 16:50:06.913 I/ActivityTaskManager(  572): START u0 {flg=0x10000000 cmp=com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity} with LAUNCH_SINGLE_TOP from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+10-21 16:50:06.916 D/SplashScreenView(  805): Build android.window.SplashScreenView{e970ccc V.E...... ......ID 0,0-0,0}
+10-21 16:50:06.916 D/SplashScreenView(  805): Icon: view: android.widget.ImageView{dfecb15 V.ED..... ......I. 0,0-0,0 #1020504 android:id/splashscreen_icon_view} drawable: com.android.wm.shell.startingsurface.SplashscreenIconDrawableFactory$ImmobileIconDrawable@e9b0e2a size: 440
+10-21 16:50:06.916 D/SplashScreenView(  805): Branding: view: android.view.View{4d2041b G.ED..... ......I. 0,0-0,0 #1020503 android:id/splashscreen_branding_view} drawable: null size w: 0 h: 0
+10-21 16:50:06.920 V/WindowManagerShell(  805): Transition requested (#29): android.os.BinderProxy@bb3e2f6 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=16 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity } baseActivity=ComponentInfo{com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity} topActivity=ComponentInfo{com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity} origActivity=null realActivity=ComponentInfo{com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity} numActivities=1 lastActiveTime=2635486 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@b02c6f7} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{2d82964 com.neoruaa.xhsdn.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1080 topActivityLetterboxHeight=2340 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 29 }
+10-21 16:50:06.925 W/Looper  (  572): Slow dispatch took 192ms main h=android.app.ActivityThread$H c=android.app.LoadedApk$ReceiverDispatcher$Args$$ExternalSyntheticLambda0@396d9bb m=0
+10-21 16:50:06.939 V/GrammaticalInflectionUtils(  572): AttributionSource: AttributionSource { uid = 10210, packageName = null, attributionTag = null, token = android.os.Binder@f52cb53, deviceId = 0, next = null } does not have READ_SYSTEM_GRAMMATICAL_GENDER permission.
+10-21 16:50:06.944 I/BpBinder(  449): onLastStrongRef automatically unlinking death recipients: 
+10-21 16:50:06.952 D/CoreBackPreview(  572): Window{18b706d u0 Splash Screen com.neoruaa.douyinxhs}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@6a8c533, mPriority=0, mIsAnimationCallback=false}
+10-21 16:50:06.973 I/TopTaskTracker( 1081): onTaskMovedToFront: (moved taskInfo to front) taskId=16, baseIntent=Intent { flg=0x10000000 cmp=com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity }
+10-21 16:50:06.976 D/Zygote  (  378): Forked child process 5534
+10-21 16:50:06.985 I/oruaa.douyinxhs( 5534): Late-enabling -Xcheck:jni
+10-21 16:50:07.012 D/EGL_emulation( 5033): app_time_stats: avg=162.89ms min=5.69ms max=911.29ms count=7
+10-21 16:50:07.019 W/System  (  572): ClassLoader referenced unknown path: 
+10-21 16:50:07.021 D/nativeloader(  572): Configuring clns-20 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/lib/x86_64:/data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+10-21 16:50:07.022 I/oruaa.douyinxhs( 5534): Using CollectorTypeCMC GC.
+10-21 16:50:07.024 W/oruaa.douyinxhs( 5534): Unexpected CPU variant for x86: x86_64.
+10-21 16:50:07.024 W/oruaa.douyinxhs( 5534): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+10-21 16:50:07.030 D/nativeloader( 5534): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+10-21 16:50:07.037 I/adbd    (  458): jdwp connection from 5534
+10-21 16:50:07.044 W/SearchServiceCore( 1489): Abort, client detached.
+10-21 16:50:07.050 W/SearchServiceCore( 1489): Abort, client detached.
+10-21 16:50:07.066 W/ActivityManager(  572): Slow operation: 111ms so far, now at startProcess: done updating battery stats
+10-21 16:50:07.069 W/SearchServiceCore( 1489): Abort, client detached.
+10-21 16:50:07.071 W/ActivityManager(  572): Slow operation: 115ms so far, now at startProcess: building log message
+10-21 16:50:07.071 I/ActivityManager(  572): Start proc 5534:com.neoruaa.douyinxhs/u0a210 for next-top-activity {com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity}
+10-21 16:50:07.071 W/ActivityManager(  572): Slow operation: 116ms so far, now at startProcess: starting to update pids map
+10-21 16:50:07.072 W/ActivityManager(  572): Slow operation: 116ms so far, now at startProcess: done updating pids map
+10-21 16:50:07.076 W/AlarmManager(  572): Package com.neoruaa.douyinxhs, uid 10210 lost permission to set exact alarms!
+10-21 16:50:07.086 V/WindowManagerShell(  805): onTransitionReady(transaction=2456721294429)
+10-21 16:50:07.103 V/WindowManagerShell(  805): onTransitionReady (#29) android.os.BinderProxy@bb3e2f6: {id=29 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@5b82a0b} m=OPEN f=NONE leash=Surface(name=Task=16)/@0xe5d40fc sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@bbb70e8} m=TO_BACK f=NONE leash=Surface(name=Task=14)/@0x669a385 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1}]}
+10-21 16:50:07.104 V/WindowManagerShell(  805): Playing animation for (#29) android.os.BinderProxy@bb3e2f6@0
+10-21 16:50:07.105 V/WindowManagerShell(  805):  try handler com.android.wm.shell.transition.DefaultMixedHandler@28f2b8a
+10-21 16:50:07.106 V/WindowManagerShell(  805):  try handler com.android.wm.shell.keyguard.KeyguardTransitionHandler@c994871
+10-21 16:50:07.107 V/WindowManagerShell(  805):  try handler com.android.wm.shell.pip.PipTransition@9bc7656
+10-21 16:50:07.114 V/WindowManagerShell(  805):  try handler com.android.wm.shell.activityembedding.ActivityEmbeddingController@ef0f973
+10-21 16:50:07.114 V/WindowManagerShell(  805):  try handler com.android.wm.shell.recents.RecentsTransitionHandler@a8d7030
+10-21 16:50:07.120 V/ShellRecents(  805): RecentsTransitionHandler.startAnimation: no controller found
+10-21 16:50:07.121 V/WindowManagerShell(  805):  try handler com.android.wm.shell.splitscreen.StageCoordinator@b8794a9
+10-21 16:50:07.121 V/WindowManagerShell(  805):  try handler com.android.wm.shell.transition.RemoteTransitionHandler@bbbfa2e
+10-21 16:50:07.122 V/WindowManager(  572): Sent Transition (#29) createdAt=10-21 16:50:06.834 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=16 displayId=0 isRunning=true baseIntent=Intent { flg=0x10000000 cmp=com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity } baseActivity=ComponentInfo{com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity} topActivity=ComponentInfo{com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity} origActivity=null realActivity=ComponentInfo{com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity} numActivities=1 lastActiveTime=2635486 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{f6aec7f Task{3dfb29f #16 type=standard A=10210:com.neoruaa.douyinxhs}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=Rect(0, 136 - 0, 0) topActivityInfo=ActivityInfo{dcf944c com.neoruaa.xhsdn.MainActivity} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= true isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=1080 topActivityLetterboxHeight=2340 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 29 }
+10-21 16:50:07.125 V/WindowManagerShell(  805): Transition doesn't have explicit remote, search filters for match for {id=29 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@5b82a0b} m=OPEN f=NONE leash=Surface(name=Task=16)/@0xe5d40fc sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@bbb70e8} m=TO_BACK f=NONE leash=Surface(name=Task=14)/@0x669a385 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1}]}
+10-21 16:50:07.126 V/WindowManagerShell(  805):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=undefined independent=true modes=[OPEN,TO_FRONT] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null},{atype=undefined independent=true modes=[CLOSE,TO_BACK] flags=IN_TASK_WITH_EMBEDDED_ACTIVITY mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@cf81d89, appThread = android.app.IApplicationThread$Stub$Proxy@f9a818e, debugName = OverlaySwipeBack }}
+10-21 16:50:07.126 V/WindowManagerShell(  805):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a169daf, appThread = android.app.IApplicationThread$Stub$Proxy@406a5bc, debugName = LauncherToDream }}
+10-21 16:50:07.132 V/WindowManagerShell(  805):  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@8bc0945, appThread = android.app.IApplicationThread$Stub$Proxy@341289a, debugName = QuickstepLaunchHome }}
+10-21 16:50:07.134 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.134 V/WindowManager(  572):     startWCT=WindowContainerTransaction { changes = {} hops = [] errorCallbackToken=null taskFragmentOrganizer=null }
+10-21 16:50:07.136 V/WindowManagerShell(  805):  Delegate animation for (#29) to null
+10-21 16:50:07.137 V/WindowManagerShell(  805):  try handler com.android.wm.shell.transition.DefaultTransitionHandler@fc2fe1
+10-21 16:50:07.137 V/WindowManagerShell(  805): start default transition animation, info = {id=29 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{android.window.IWindowContainerToken$Stub$Proxy@5b82a0b} m=OPEN f=NONE leash=Surface(name=Task=16)/@0xe5d40fc sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1},{WCT{android.window.IWindowContainerToken$Stub$Proxy@bbb70e8} m=TO_BACK f=NONE leash=Surface(name=Task=14)/@0x669a385 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1}]}
+10-21 16:50:07.138 V/WindowManagerShell(  805): loadAnimation: anim=android.view.animation.AnimationSet@e2ec632 animAttr=0x9 type=OPEN isEntrance=false
+10-21 16:50:07.139 V/WindowManagerShell(  805): loadAnimation: anim=android.view.animation.AnimationSet@7e97500 animAttr=0x8 type=OPEN isEntrance=true
+10-21 16:50:07.143 V/WindowManager(  572):     info={id=29 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[
+10-21 16:50:07.143 V/WindowManager(  572):         {WCT{RemoteToken{f6aec7f Task{3dfb29f #16 type=standard A=10210:com.neoruaa.douyinxhs}}} m=OPEN f=NONE leash=Surface(name=Task=16)/@0xcf64edd sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1},
+10-21 16:50:07.143 V/WindowManager(  572):         {WCT{RemoteToken{220b447 Task{696d107 #14 type=standard A=10162:com.android.calendar.event.LaunchInfoActivity}}} m=TO_BACK f=NONE leash=Surface(name=Task=14)/@0x6df03c8 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 taskParent=-1}
+10-21 16:50:07.143 V/WindowManager(  572):     ]}
+10-21 16:50:07.145 V/WindowManagerShell(  805):  animated by com.android.wm.shell.transition.DefaultTransitionHandler@fc2fe1
+10-21 16:50:07.146 W/Looper  (  805): Slow dispatch took 42ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.Transitions$TransitionPlayerImpl$$ExternalSyntheticLambda0@1ffe0df m=0
+10-21 16:50:07.147 W/Looper  (  805): Drained
+10-21 16:50:07.150 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.151 W/Looper  (  805): Slow delivery took 31ms wmshell.main h=android.os.Handler c=android.window.TaskOrganizer$1$$ExternalSyntheticLambda7@bf0e12c m=0
+10-21 16:50:07.154 W/UserManagerService(  572): Requested status bar icon for non-badged user 0
+10-21 16:50:07.155 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.156 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.157 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.198 I/Auth    ( 1544): [SupervisedAccountIntentOperation] onHandleIntent(): android.intent.action.PACKAGE_ADDED
+10-21 16:50:07.199 I/Auth    ( 1544): [SupervisedAccountIntentOperation] This operation is disabled
+10-21 16:50:07.203 V/Backup  ( 1544): [PhotosPackagedAddedIO] Flag is disabled.
+10-21 16:50:07.210 D/ApplicationLoaders( 5534): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+10-21 16:50:07.217 D/ApplicationLoaders( 5534): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+10-21 16:50:07.218 W/ziparchive( 5534): Unable to open '/data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/base.dm': No such file or directory
+10-21 16:50:07.219 W/ziparchive( 5534): Unable to open '/data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/base.dm': No such file or directory
+10-21 16:50:07.253 I/netd    (  377): tetherGetStats() -> {[]} <1.17ms>
+10-21 16:50:07.270 W/Looper  (  572): Drained
+10-21 16:50:07.270 W/Looper  (  572): Slow dispatch took 146ms main h=android.app.job.JobServiceEngine$JobHandler c=null m=2
+10-21 16:50:07.319 D/BoundBrokerSvc( 1544): onBind: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+10-21 16:50:07.332 D/BoundBrokerSvc( 1544): Loading bound service for intent: Intent { act=com.google.android.gms.common.BIND_SHARED_PREFS pkg=com.google.android.gms }
+10-21 16:50:07.365 I/FontLog ( 1024): Package com.neoruaa.douyinxhs has no metadata [CONTEXT service_id=132 ]
+10-21 16:50:07.370 I/Fitness ( 1024): FitCleanupIntentOperation received Intent android.intent.action.PACKAGE_REMOVED [CONTEXT service_id=17 ]
+10-21 16:50:07.382 W/Looper  (  805): Drained
+10-21 16:50:07.389 W/gle.android.gms( 1544): Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] idle (5548) at void pkf.run()(:com.google.android.gms@242335041@24.23.35 (190800-646585959):73) waiters=1 in void pkf.run() for 125ms
+10-21 16:50:07.394 W/ogle.android.as( 1323): Long monitor contention with owner aiai-min-shared-0 (1480) at java.lang.Object ibk.b()(PG:48) waiters=0 in java.lang.Object ibk.b() for 817ms
+10-21 16:50:07.469 I/.apps.wellbeing( 4935): Background concurrent mark compact GC freed 1116KB AllocSpace bytes, 0(0B) LOS objects, 49% free, 3311KB/6623KB, paused 19.471ms,60.061ms total 816.364ms
+10-21 16:50:07.475 W/id.ext.services(  990): Reducing the number of considered missed Gc histogram windows from 260 to 100
+10-21 16:50:07.528 W/gle.android.gms( 1544): Long monitor contention with owner [com.google.android.gms.chimera.container.intentoperation.GmsIntentOperationChimeraService-Executor] processing com.google.android.gms.icing.proxy.AppsMonitorIntentOperation for action android.intent.action.PACKAGE_REPLACED (5554) at void pkf.run()(:com.google.android.gms@242335041@24.23.35 (190800-646585959):73) waiters=0 in void pkf.run() for 136ms
+10-21 16:50:07.566 W/Looper  (  572): Slow dispatch took 109ms android.ui h=com.android.server.am.ActivityManagerService$UiHandler c=com.android.server.am.UidObserverController$$ExternalSyntheticLambda0@e80255b m=0
+10-21 16:50:07.570 D/nativeloader( 5534): Configuring clns-7 for other apk /data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/lib/x86_64:/data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/base.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.neoruaa.douyinxhs
+10-21 16:50:07.581 W/SQLiteLog( 1544): (28) double-quoted string literal: "com.neoruaa.douyinxhs"
+10-21 16:50:07.590 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.593 V/GraphicsEnvironment( 5534): Currently set values for:
+10-21 16:50:07.599 V/GraphicsEnvironment( 5534):   angle_gl_driver_selection_pkgs=[]
+10-21 16:50:07.600 V/GraphicsEnvironment( 5534):   angle_gl_driver_selection_values=[]
+10-21 16:50:07.600 V/GraphicsEnvironment( 5534): Global.Settings values are invalid: number of packages: 0, number of values: 0
+10-21 16:50:07.600 V/GraphicsEnvironment( 5534): Neither updatable production driver nor prerelease driver is supported.
+10-21 16:50:07.611 D/CompatChangeReporter(  572): Compat change id reported: 151861875; UID 10137; state: ENABLED
+10-21 16:50:07.618 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.623 D/Zygote  (  378): Forked child process 5573
+10-21 16:50:07.632 I/oruaa.douyinxhs( 5534): WaitForGcToComplete blocked ClassLinker on None for 5.274ms
+10-21 16:50:07.636 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.644 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.647 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.649 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.649 I/.apps.messaging( 5573): Using CollectorTypeCMC GC.
+10-21 16:50:07.650 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.651 W/.apps.messaging( 5573): Unexpected CPU variant for x86: x86_64.
+10-21 16:50:07.651 W/.apps.messaging( 5573): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+10-21 16:50:07.653 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.654 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.656 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.658 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.659 I/adbd    (  458): jdwp connection from 5573
+10-21 16:50:07.661 I/AiAiTextClassifier( 1323): [VisualCortexAdapter]: provideRegistration: Registered Prominent Screen Entities for updates.
+10-21 16:50:07.664 V/WindowManagerShell(  805): Transition animation finished (aborted=false), notifying core (#29) android.os.BinderProxy@bb3e2f6@0
+10-21 16:50:07.665 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.669 D/nativeloader( 5573): Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+10-21 16:50:07.671 D/VRI[WhatsNewFullScreen]( 5033): visibilityChanged oldVisibility=true newVisibility=false
+10-21 16:50:07.674 W/ActivityManager(  572): Slow operation: 55ms so far, now at startProcess: done updating battery stats
+10-21 16:50:07.676 V/WindowManager(  572): Finish Transition (#29): created at 10-21 16:50:06.834 collect-started=9.231ms request-sent=78.645ms started=98.021ms ready=249.165ms sent=251.593ms finished=833.336ms
+10-21 16:50:07.686 W/ActivityManager(  572): Slow operation: 74ms so far, now at startProcess: building log message
+10-21 16:50:07.700 I/ActivityManager(  572): Start proc 5573:com.google.android.apps.messaging/u0a137 for service {com.google.android.apps.messaging/androidx.work.impl.background.systemjob.SystemJobService}
+10-21 16:50:07.700 W/ActivityManager(  572): Slow operation: 89ms so far, now at startProcess: starting to update pids map
+10-21 16:50:07.701 W/ActivityManager(  572): Slow operation: 89ms so far, now at startProcess: done updating pids map
+10-21 16:50:07.702 V/WindowManagerShell(  805): Track 0 became idle
+10-21 16:50:07.703 V/WindowManagerShell(  805): All active transition animations finished
+10-21 16:50:07.704 W/Looper  (  805): Slow dispatch took 41ms wmshell.main h=android.os.Handler c=com.android.wm.shell.transition.DefaultTransitionHandler$$ExternalSyntheticLambda0@20e418 m=0
+10-21 16:50:07.709 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.715 W/UserManagerService(  572): Requested status bar icon for non-badged user 0
+10-21 16:50:07.724 W/UserManagerService(  572): Requested status bar icon for non-badged user 0
+10-21 16:50:07.764 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.801 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.804 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:07.812 D/ApplicationLoaders( 5573): Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+10-21 16:50:07.820 D/nativeloader( 5573): Configuring clns-7 for other apk /system_ext/framework/SatelliteClient.jar. target_sdk_version=35, uses_libraries=ALL, library_path=/product/priv-app/PrebuiltBugle/lib/x86_64:/product/priv-app/PrebuiltBugle/PrebuiltBugle.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.apps.messaging
+10-21 16:50:07.821 D/ApplicationLoaders( 5573): Returning zygote-cached class loader: /system_ext/framework/androidx.window.extensions.jar
+10-21 16:50:07.824 D/ApplicationLoaders( 5573): Returning zygote-cached class loader: /system_ext/framework/androidx.window.sidecar.jar
+10-21 16:50:07.829 I/Icing   ( 1544): IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=AppsCorpus serviceId=36
+10-21 16:50:07.844 D/BoundBrokerSvc( 1544): onBind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+10-21 16:50:07.844 D/BoundBrokerSvc( 1544): Loading bound service for intent: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+10-21 16:50:07.871 D/nativeloader( 5573): InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+10-21 16:50:07.872 D/nativeloader( 5573): Configuring product-clns-8 for unbundled product apk /product/priv-app/PrebuiltBugle/PrebuiltBugle.apk. target_sdk_version=35, uses_libraries=, library_path=/product/priv-app/PrebuiltBugle/lib/x86_64:/product/priv-app/PrebuiltBugle/PrebuiltBugle.apk!/lib/x86_64:/product/lib64:/system/product/lib64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.apps.messaging:/product/lib64:/system/product/lib64
+10-21 16:50:07.872 D/nativeloader( 5573): InitVndkspLibrariesProduct: VNDK is deprecated with product
+10-21 16:50:07.874 D/CompatChangeReporter( 5573): Compat change id reported: 202956589; UID 10137; state: ENABLED
+10-21 16:50:07.884 V/GraphicsEnvironment( 5573): Currently set values for:
+10-21 16:50:07.884 V/GraphicsEnvironment( 5573):   angle_gl_driver_selection_pkgs=[]
+10-21 16:50:07.884 V/GraphicsEnvironment( 5573):   angle_gl_driver_selection_values=[]
+10-21 16:50:07.885 V/GraphicsEnvironment( 5573): Global.Settings values are invalid: number of packages: 0, number of values: 0
+10-21 16:50:07.885 V/GraphicsEnvironment( 5573): Neither updatable production driver nor prerelease driver is supported.
+10-21 16:50:07.892 I/MultiDex( 5573): Installing application
+10-21 16:50:07.892 I/MultiDex( 5573): VM with version 2.1.0 has multidex support
+10-21 16:50:07.892 I/MultiDex( 5573): VM has multidex support, MultiDex support library is disabled.
+10-21 16:50:07.910 I/Icing   ( 1544): Usage reports ok 3, Failed Usage reports 0, indexed 0, rejected 0
+10-21 16:50:07.930 D/PrimesLoggerHolder( 5573): Primes instant initialization
+10-21 16:50:07.947 I/dfmd    ( 5573): SslGuard completed installation.
+10-21 16:50:07.958 I/Bugle   ( 5573): BugleApplicationBase: Bugle version: messages.android_20240528_00_rc01_alldpi.x86_64.phone , Bugle version code: 235003880
+10-21 16:50:07.960 I/Icing   ( 1544): IndexChimeraService.getServiceInterface callingPackage=com.google.android.gms componentName=null serviceId=30
+10-21 16:50:07.960 I/Bugle   ( 5573): DarkModeManager: setDarkMode: -1
+10-21 16:50:07.981 D/FileUtils(  572): Rounded bytes from 2592718848 to 4000000000
+10-21 16:50:08.026 I/Icing   ( 1544): Usage reports ok 0, Failed Usage reports 0, indexed 0, rejected 0
+10-21 16:50:08.050 D/WM-PackageManagerHelper( 5573): Skipping component enablement for androidx.work.impl.background.systemjob.SystemJobService
+10-21 16:50:08.050 D/WM-Schedulers( 5573): Created SystemJobScheduler and enabled SystemJobService
+10-21 16:50:08.140 D/CompatChangeReporter( 5573): Compat change id reported: 312399441; UID 10137; state: ENABLED
+10-21 16:50:08.148 D/CompatChangeReporter( 5573): Compat change id reported: 311402873; UID 10137; state: ENABLED
+10-21 16:50:08.149 D/CompatChangeReporter( 5573): Compat change id reported: 323349338; UID 10137; state: ENABLED
+10-21 16:50:08.150 W/TimedProcessReaper( 5573): Scheduling killing of process to refresh configuration
+10-21 16:50:08.152 D/CompatChangeReporter(  572): Compat change id reported: 311402873; UID 10137; state: ENABLED
+10-21 16:50:08.153 D/CompatChangeReporter(  572): Compat change id reported: 323349338; UID 10137; state: ENABLED
+10-21 16:50:08.228 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.230 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.230 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.232 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.239 W/OptProp (  572): Cannot read opt property android.window.PROPERTY_COMPAT_ENABLE_FAKE_FOCUS
+10-21 16:50:08.240 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.245 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.246 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.247 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.266 W/JobScheduler(  572): Job didn't exist in JobStore: 8dd5a9f {androidx.work.systemjobscheduler} #u0a137/1017 @androidx.work.systemjobscheduler@com.google.android.apps.messaging/androidx.work.impl.background.systemjob.SystemJobService
+10-21 16:50:08.581 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.582 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.584 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.588 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.591 D/CompatChangeReporter(  572): Compat change id reported: 311208629; UID 10137; state: ENABLED
+10-21 16:50:08.593 D/MddListenableWorkerFactory( 5573): createWorker for class: com.google.apps.tiktok.contrib.work.TikTokListenableWorker
+10-21 16:50:08.668 W/Bugle   ( 5573): TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+10-21 16:50:08.684 W/HWUI    ( 5534): Unknown dataspace 0
+10-21 16:50:08.700 D/ConnectivityService(  572): requestNetwork for uid/pid:10137/5573 activeRequest: null callbackRequest: 122 [NetworkRequest [ TRACK_DEFAULT id=123, [ Capabilities: INTERNET&NOT_RESTRICTED&TRUSTED&NOT_VCN_MANAGED&NOT_BANDWIDTH_CONSTRAINED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ], NetworkRequest [ REQUEST id=124, [ Transports: SATELLITE Capabilities: INTERNET&TRUSTED&NOT_VCN_MANAGED Uid: 10137 RequestorUid: 10137 RequestorPkg: com.google.android.apps.messaging UnderlyingNetworks: Null] ]] callback flags: 0 order: 2147483647 isUidTracked: false
+10-21 16:50:08.705 D/ConnectivityService(  572): NetReassign [123 : null → 101] [c 0] [a 1] [i 0]
+10-21 16:50:08.745 D/CompatChangeReporter( 5573): Compat change id reported: 279646685; UID 10137; state: ENABLED
+10-21 16:50:08.751 I/SyncManagerImpl( 5573): #sync(). Running Synclets and scheduling next sync.
+10-21 16:50:08.757 I/Bugle   ( 5573): DatabaseHelperBasic: sqlite version is 3.44.3
+10-21 16:50:08.763 I/Bugle   ( 5573): Initializing EmojiCompat
+10-21 16:50:08.765 I/Bugle   ( 5573): DatabaseHelperBasic: sqlite version is 3.44.3
+10-21 16:50:08.781 I/SyncManagerImpl( 5573): Starting synclet: TemplateFetcherSynclet
+10-21 16:50:08.797 I/CarrierServices( 5573): Initializing Carrier Services Library. [CONTEXT thread_id=52 ]
+10-21 16:50:08.800 I/SyncManagerImpl( 5573): Completed sync. Scheduling next wakeup
+10-21 16:50:08.801 I/FontLog ( 1024): Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+10-21 16:50:08.803 I/FontLog ( 1024): Query [Noto Color Emoji Compat] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+10-21 16:50:08.806 I/SyncManagerImpl( 5573): #sync() complete
+10-21 16:50:08.813 I/SyncWorkManagerOneTimeS( 5573): Scheduling next onetime WorkManager workers
+10-21 16:50:08.814 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.819 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.822 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:08.829 I/WM-WorkerWrapper( 5573): Worker result SUCCESS for Work [ id=c2f9ad9f-c247-4278-a48e-08453349622c, tags={ com.google.apps.tiktok.contrib.work.TikTokListenableWorker,com.google.apps.tiktok.sync.impl.workmanager.SyncWorker,TikTokWorker#com.google.apps.tiktok.sync.impl.workmanager.SyncWorker } ]
+10-21 16:50:08.831 I/FontLog ( 1024): Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+10-21 16:50:08.835 I/FontLog ( 1024): Pulling font file for id = 31, cache size = 6 [CONTEXT service_id=132 ]
+10-21 16:50:08.837 I/CarrierServices( 5573): Initializing Carrier Services Logging. [CONTEXT thread_id=52 ]
+10-21 16:50:08.844 I/FontLog ( 1024): Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+10-21 16:50:08.847 I/FontLog ( 1024): Query [Noto Color Emoji Compat] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+10-21 16:50:08.851 I/FontLog ( 1024): Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+10-21 16:50:08.861 I/BugleDataModel( 5573): HeavyWorkQueueEmptyObserver: Starting observation of WorkQueueWorkManagerTable
+10-21 16:50:08.871 I/FontLog ( 1024): Pulling font file for id = 32, cache size = 6 [CONTEXT service_id=132 ]
+10-21 16:50:08.875 I/FontLog ( 1024): Pulling font file for id = 31, cache size = 6 [CONTEXT service_id=132 ]
+10-21 16:50:08.878 I/FontLog ( 1024): Pulling font file for id = 32, cache size = 6 [CONTEXT service_id=132 ]
+10-21 16:50:08.973 I/Icing   ( 1544): Indexing com.google.android.gms-apps from com.google.android.gms
+10-21 16:50:08.990 I/Icing   ( 1544): Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+10-21 16:50:09.000 I/Icing   ( 1544): Indexing done com.google.android.gms-apps
+10-21 16:50:09.003 I/Icing   ( 1544): Indexing done com.google.android.gms-internal.3p:MobileApplication
+10-21 16:50:09.014 I/LogSaver( 5573): LogSaver new instance with filename: carrier_services
+10-21 16:50:09.047 I/BugleBackup( 5573): Registering preference change listener for "bugle".
+10-21 16:50:09.055 I/Icing   ( 1544): Indexing com.google.android.gms-internal.3p:MobileApplication from com.google.android.gms
+10-21 16:50:09.058 I/Icing   ( 1544): Indexing done com.google.android.gms-internal.3p:MobileApplication
+10-21 16:50:09.064 I/SyncWorkManagerOneTimeS( 5573): Successfully scheduled next onetime workers
+10-21 16:50:09.086 I/BugleRcs( 5573): couldn't get package info for carrier services package with name com.google.android.ims
+10-21 16:50:09.086 I/BugleRcs( 5573): android.content.pm.PackageManager$NameNotFoundException: com.google.android.ims
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at android.app.ApplicationPackageManager.getPackageInfoAsUser(ApplicationPackageManager.java:273)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:233)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at android.app.ApplicationPackageManager.getPackageInfo(ApplicationPackageManager.java:227)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at bvlg.<init>(PG:48)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at bvlg.a(PG:10)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at bhqn.d(PG:27)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at aguf.run(PG:18)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at dkqk.run(PG:21)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at dqsy.a(PG:3)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at dqrv.run(PG:21)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at dqsz.run(PG:5)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at crzm.run(PG:3)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at cryq.run(PG:6)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at java.lang.Thread.run(Thread.java:1012)
+10-21 16:50:09.086 I/BugleRcs( 5573): 	at csaw.run(PG:64)
+10-21 16:50:09.204 I/BugleRcsProvisioning( 5573): BugleSystemBindingManager: onBuglePhenotypeFlagChanged
+10-21 16:50:09.214 I/Bugle   ( 5573): TelephonyManagerFactory: Returning per-subscription TelephonyManager (>= N) subscription{id:1}
+10-21 16:50:09.216 D/CompatChangeReporter( 5573): Compat change id reported: 330583731; UID 10137; state: ENABLED
+10-21 16:50:09.217 D/CompatChangeReporter( 5573): Compat change id reported: 303742236; UID 10137; state: ENABLED
+10-21 16:50:09.223 I/BugleRcsEngine( 5573): SystemBinding enabled: true [CONTEXT log_prefix="SystemBindingManager" thread_id=46 ]
+10-21 16:50:09.225 I/BugleRcsEngine( 5573): System Binding updated [CONTEXT thread_id=43 ]
+10-21 16:50:09.244 W/BugleRcsEngine( 5573): Unable to send diagnostic log [CONTEXT thread_id=61 ]
+10-21 16:50:09.250 D/CompatChangeReporter(  572): Compat change id reported: 297989574; UID 10137; state: ENABLED
+10-21 16:50:09.252 W/BugleRcsEngine( 5573): Unable to send diagnostic log [CONTEXT thread_id=52 ]
+10-21 16:50:09.350 I/BugleTransport( 5573): onBuglePhenotypeFlagChanged: kicking off updateActiveTransport
+10-21 16:50:09.391 I/BugleRcsEngine( 5573): RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist() [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=54 ]
+10-21 16:50:09.397 I/BugleRcsEngine( 5573): RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist() [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=63 ]
+10-21 16:50:09.407 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.409 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.410 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.412 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.412 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.418 W/BugleAction( 5573): Failed to get msisdn from Bugle
+10-21 16:50:09.419 I/Bugle   ( 5573): RcsAvailabilityUtilForProvisioningEngineV2: updateAvailabilityAsync, hint: NO_HINT
+10-21 16:50:09.422 I/RcsAvailabilityUpdaterL( 5573): updateAvailabilityAsync: scheduling updateRcsAvailability call. Hint: NO_HINT, enableWelcomePopupWithoutGoogleTos: false, reshowSuccessPopup: false
+10-21 16:50:09.437 D/MddListenableWorkerFactory( 5573): createWorker for class: com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim
+10-21 16:50:09.458 W/Bugle   ( 5573): Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+10-21 16:50:09.460 I/Bugle   ( 5573): TelephonyManagerFactory: Returning per-subscription TelephonyManager (>= N) subscription{id:-1}
+10-21 16:50:09.462 I/WM-WorkerWrapper( 5573): Worker result SUCCESS for Work [ id=74f74a02-9bd4-431c-b598-bb9fccc0d2e2, tags={ com.google.android.apps.messaging.shared.datamodel.workqueue.WorkQueueWorkerShim,data_upgrade- } ]
+10-21 16:50:09.466 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.468 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.470 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.473 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.501 W/Bugle   ( 5573): Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+10-21 16:50:09.504 W/Bugle   ( 5573): TextClassifierLibManagerImpl: Reclaiming memory at level: 40
+10-21 16:50:09.516 I/BugleBackup( 5573): Registering preference change listener for "buglesub_-1".
+10-21 16:50:09.519 W/Bugle   ( 5573): Bugle: SubscriptionMetadataUtils get: unexpected subId = -2, replacing with -1
+10-21 16:50:09.522 I/Bugle   ( 5573): getRawTelephonyPhoneNumber redacted-pii[0-chars] [CONTEXT sub_id=-1 ]
+10-21 16:50:09.524 I/BugleBackup( 5573): Registering preference change listener for "buglesub_1".
+10-21 16:50:09.593 W/BugleAction( 5573): No default number, returning empty msisdn
+10-21 16:50:09.595 I/BugleRcsEngine( 5573): [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=64 ]
+10-21 16:50:09.596 I/BugleRcsEngine( 5573): isRcsAvailableForSubId called with an invalid sub id: -2 [CONTEXT log_prefix="RcsProvisioningManager" thread_id=54 ]
+10-21 16:50:09.598 I/RcsAvailabilityUpdaterL( 5573): RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+10-21 16:50:09.598 I/RcsAvailabilityUpdaterL( 5573): updateRcsAvailability: currentAvailability: 1, newAvailability: 9, hint: NO_HINT
+10-21 16:50:09.599 I/BugleRcsEngine( 5573): [SR]: Single Registration is disabled. Skipping Single Registration capability check for subId: 1, OS.isAtLeastS:[true], enableSingleRegistrationProvisioning:[false] [CONTEXT thread_id=52 ]
+10-21 16:50:09.599 I/RcsAvailabilityUpdaterL( 5573): RcsAvailability configuration availability and enabled status: simId: redacted-pii:sim_id[chars:20,last3:897], SipConnectionType: DUAL_REG, isConfigurationAvailableAndEnabled: false
+10-21 16:50:09.600 I/RcsAvailabilityUpdaterL( 5573): updateRcsAvailability: currentAvailability: 1, newAvailability: 9, hint: NO_HINT
+10-21 16:50:09.607 I/BugleTransport( 5573): isChatAvailable: RcsAvailability is DISABLED_SIM_ABSENT (RCS is disabled due to SIM absent)
+10-21 16:50:09.609 I/BugleTransport( 5573): updateActiveTransport: refreshing chat transport
+10-21 16:50:09.612 I/BugleRcsEngine( 5573): RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist() [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=52 ]
+10-21 16:50:09.614 I/BugleTransport( 5573): Tachygram is disabled because the RCS Configuration is empty [CONTEXT ratelimit_period="5 SECONDS" ]
+10-21 16:50:09.616 I/BugleTransport( 5573): Enabled chat transport is TRANSPORT_RCS [CONTEXT group_by="TRANSPORT_RCS" ratelimit_period="5 SECONDS" ]
+10-21 16:50:09.617 I/BugleTransport( 5573): refreshChatTransport: isChatAvailable: false, enabledTransport: 1, configuration: <empty>
+10-21 16:50:09.697 I/RcsClientLib( 5573): Connecting RcsEngineLifecycleService
+10-21 16:50:09.698 W/RcsClientLib( 5573): No CS.apk RCS service found. Is RCS running in Bugle?
+10-21 16:50:09.700 I/RcsClientLib( 5573): shouldUseCarrierServicesJibeService: false, CarrierServices rcs service found: false
+10-21 16:50:09.707 I/RcsClientLib( 5573): com.google.android.rcs.client.lifecycle.RcsEngineLifecycleService connected
+10-21 16:50:09.719 I/BugleRcsEngine( 1375): triggerStopRcsStack for msisdn:redacted-pii:phone_number[chars:0,last2:] [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[92f81056-c205]" thread_id=65 ]
+10-21 16:50:09.720 I/BugleRcsEngine( 1375): handleMessage processing message:[STOP_RCS_STACK] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[92f81056-c205]>Handler" thread_id=60 ]
+10-21 16:50:09.721 I/BugleRcsEngine( 1375): RCS engine STOP RCS stack [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[92f81056-c205]>Handler" thread_id=60 ]
+10-21 16:50:09.722 I/BugleRcsEngine( 1375): imsModule is null, shutdown not required [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[92f81056-c205]" thread_id=60 ]
+10-21 16:50:09.722 I/RcsClientLib( 5573): Disconnecting RcsEngineLifecycleService
+10-21 16:50:09.723 I/BugleRcsEngine( 1375): skipping imsModule.stop [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[92f81056-c205]" thread_id=60 ]
+10-21 16:50:09.724 I/BugleRcsEngine( 1375): handleMessage processing message:[NOTIFY_UPTIME_IGNORE_STATE_CHANGED] with [non-null]:RcsEngineImpl reference [CONTEXT log_prefix="RcsEngineImpl[DUAL_REG]:[92f81056-c205]>Handler" thread_id=60 ]
+10-21 16:50:09.728 I/oruaa.douyinxhs( 5534): Compiler allocated 5174KB to compile void android.view.ViewRootImpl.performTraversals()
+10-21 16:50:09.731 I/BugleRcsEngine( 1375): RCS Configuration storage in Bugle is disabled by p/h flag, using ProvisioningEngineStateCacheUtil.getProvisioningConfigurationForGivenSimIfExist() [CONTEXT log_prefix="ProvisioningEngineDataRetriever" thread_id=60 ]
+10-21 16:50:09.828 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.829 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:09.833 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:10.532 E/TaskPersister(  572): File error accessing recents directory (directory doesn't exist?).
+10-21 16:50:10.603 W/oruaa.douyinxhs( 5534): Accessing hidden method Landroid/os/SystemProperties;->addChangeCallback(Ljava/lang/Runnable;)V (unsupported, reflection, allowed)
+10-21 16:50:10.838 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:10.840 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:10.843 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:11.821 D/CoreBackPreview(  572): Window{32471d4 u0 com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4078559, mPriority=0, mIsAnimationCallback=false}
+10-21 16:50:11.849 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:11.851 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:11.854 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:12.320 I/netd    (  377): tetherGetStats() -> {[]} <0.77ms>
+10-21 16:50:12.329 W/InputDispatcher(  572): Not sending touch gesture to 7f53af2 ActivityRecordInputSink com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity because it has config NO_INPUT_CHANNEL
+10-21 16:50:12.857 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:12.859 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:12.863 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:12.870 I/EGL_emulation( 5534): Opening libGLESv1_CM_emulation.so
+10-21 16:50:12.871 I/EGL_emulation( 5534): Opening libGLESv2_emulation.so
+10-21 16:50:12.940 I/oruaa.douyinxhs( 5534): Compiler allocated 5417KB to compile void android.view.ViewRootImpl.performTraversals()
+10-21 16:50:12.941 W/HWUI    ( 5534): Failed to choose config with EGL_SWAP_BEHAVIOR_PRESERVED, retrying without...
+10-21 16:50:12.942 W/HWUI    ( 5534): Failed to initialize 101010-2 format, error = EGL_SUCCESS
+10-21 16:50:13.179 I/hwservicemanager(  170): getTransport: Cannot find entry android.hardware.graphics.mapper@4.0::IMapper/default in either framework or device VINTF manifest.
+--------- beginning of kernel
+10-21 16:50:13.065 I/servicemanager(    0): Caller(pid=5534,uid=10210,sid=u:r:untrusted_app:s0:c210,c256,c512,c768) Could not find android.hardware.graphics.allocator.IAllocator/default in the VINTF manifest. No alternative instances declared in VINTF.
+10-21 16:50:13.179 I/Gralloc4( 5534): mapper 4.x is not supported
+10-21 16:50:13.914 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:13.917 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:13.920 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:14.128 W/ziparchive(  572): Unable to open '/data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/base.dm': No such file or directory
+10-21 16:50:14.139 I/HWUI    ( 5534): Davey! duration=5434ms; Flags=1, FrameTimelineVsyncId=791429, IntendedVsync=2637266049734, Vsync=2637266049734, InputEventId=0, HandleInputStart=2637274681500, AnimationStart=2637274880600, PerformTraversalsStart=2637274995900, DrawStart=2641844859900, FrameDeadline=2637282716400, FrameInterval=2637274673400, FrameStartTime=16666666, SyncQueued=2641987180800, SyncStart=2641987932500, IssueDrawCommandsStart=2641989712600, SwapBuffers=2642684601000, FrameCompleted=2642701408900, DequeueBufferDuration=104800, QueueBufferDuration=701700, GpuCompleted=2642701408900, SwapBuffersCompleted=2642686680600, DisplayPresentTime=72904454231359566, CommandSubmissionCompleted=2642684601000, 
+10-21 16:50:14.140 I/ActivityTaskManager(  572): Displayed com.neoruaa.douyinxhs/com.neoruaa.xhsdn.MainActivity for user 0: +7s353ms
+10-21 16:50:14.393 W/oruaa.douyinxhs( 5534): Verification of void androidx.core.graphics.TypefaceCompat.<clinit>() took 162.265ms (610.11 bytecodes/s) (4616B approximate peak alloc)
+10-21 16:50:14.463 I/FontLog ( 1024): Received query Noto Color Emoji Compat, URI content://com.google.android.gms.fonts [CONTEXT service_id=132 ]
+10-21 16:50:14.465 I/FontLog ( 1024): Query [emojicompat-emoji-font] resolved to {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} [CONTEXT service_id=132 ]
+10-21 16:50:14.470 I/FontLog ( 1024): Fetch {Noto Color Emoji Compat, wdth 100.0, wght 400, ital 0.0, bestEffort false} end status Status{statusCode=SUCCESS, resolution=null} [CONTEXT service_id=132 ]
+10-21 16:50:14.474 I/netd    (  377): tetherGetStats() -> {[]} <1.81ms>
+10-21 16:50:14.482 I/FontLog ( 1024): Pulling font file for id = 33, cache size = 7 [CONTEXT service_id=132 ]
+10-21 16:50:14.496 I/FontLog ( 1024): Pulling font file for id = 33, cache size = 7 [CONTEXT service_id=132 ]
+10-21 16:50:14.518 W/WindowOnBackDispatcher(  805): sendCancelIfRunning: isInProgress=false callback=android.view.ViewRootImpl$$ExternalSyntheticLambda11@e12db93
+10-21 16:50:14.567 D/CoreBackPreview(  572): Window{18b706d u0 Splash Screen com.neoruaa.douyinxhs EXITING}: Setting back callback null
+10-21 16:50:14.570 W/InputManager-JNI(  572): Input channel object '18b706d Splash Screen com.neoruaa.douyinxhs (client)' was disposed without first being removed with the input manager!
+10-21 16:50:14.591 W/FrameTracker(  805): Missed SF frame:JANK_SURFACEFLINGER_DEADLINE_MISSED, 791484, 18272850, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.592 W/FrameTracker(  805): Missed App frame:UNKNOWN: 264, 791499, 47991284, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.593 W/FrameTracker(  805): Missed App frame:UNKNOWN: 74, 791514, 0, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.594 W/FrameTracker(  805): Missed SF frame:UNKNOWN: 74, 791514, 0, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.595 W/FrameTracker(  805): Missing HWUI jank callback for vsyncId: 791514, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.596 W/FrameTracker(  805): Missed SF frame:UNKNOWN: 66, 791521, 202430586, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.599 W/FrameTracker(  805): Missed App frame:UNKNOWN: 88, 791529, 214542620, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.599 W/FrameTracker(  805): Missed SF frame:UNKNOWN: 88, 791529, 214542620, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.599 W/FrameTracker(  805): Missed SF frame:UNKNOWN: 80, 791537, 193670388, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.599 W/FrameTracker(  805): Missed SF frame:UNKNOWN: 80, 791552, 25633662, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.601 W/FrameTracker(  805): Missed SF frame:UNKNOWN: 80, 791560, 23695496, CUJ=J<SPLASHSCREEN_EXIT_ANIM>
+10-21 16:50:14.610 V/PerfettoTrigger(  805): Triggering /system/bin/trigger_perfetto com.android.telemetry.interaction-jank-monitor-39
+10-21 16:50:14.650 I/Choreographer( 5534): Skipped 312 frames!  The application may be doing too much work on its main thread.
+10-21 16:50:14.669 D/XHS_Debug( 5534): checkClipboard: AutoRead=false, ShowBubble=true, ManualInput=false
+10-21 16:50:14.673 D/XHS_Debug( 5534): No Primary Clip -> Hide Bubble
+10-21 16:50:14.693 I/ImeTracker(  572): com.neoruaa.douyinxhs:9dcded2d: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+10-21 16:50:14.697 I/ImeTracker(  572): com.neoruaa.douyinxhs:9dcded2d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+10-21 16:50:14.707 D/ProfileInstaller( 5534): Installing profile for com.neoruaa.douyinxhs
+10-21 16:50:14.722 I/GoogleInputMethodService( 1244): GoogleInputMethodService.onFinishInput():3157 
+10-21 16:50:14.733 I/GoogleInputMethodService( 1244): GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+10-21 16:50:14.734 I/GoogleInputMethodService( 1244): GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.neoruaa.douyinxhs, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+10-21 16:50:14.736 I/GoogleInputMethodService( 1244): GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+10-21 16:50:14.738 I/AndroidIME( 1244): InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+10-21 16:50:14.741 W/PackageConfigPersister(  572): App-specific configuration not found for packageName: com.neoruaa.douyinxhs and userId: 0
+10-21 16:50:14.926 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:14.927 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:14.930 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:15.014 V/ClearcutMetricXmitter( 5573): Transmission is done.
+10-21 16:50:15.015 V/ClearcutMetricXmitter( 5573): Transmission is done.
+10-21 16:50:15.936 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:15.938 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:15.942 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:16.946 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:16.948 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:16.951 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:16.954 I/netd    (  377): tetherGetStats() -> {[]} <1.14ms>
+10-21 16:50:17.272 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.399 D/ActivityManager(  572): freezing 1489 com.google.android.googlequicksearchbox:search
+10-21 16:50:17.404 D/ActivityManager(  572): freezing 2201 com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+10-21 16:50:17.468 D/EGL_emulation( 5534): app_time_stats: avg=1118.13ms min=10.95ms max=2565.75ms count=3
+10-21 16:50:17.472 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.473 I/GoogleInputMethodService( 1244): GoogleInputMethodService.onFinishInput():3157 
+10-21 16:50:17.477 I/GoogleInputMethodService( 1244): GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 0, locked = false
+10-21 16:50:17.478 I/GoogleInputMethodService( 1244): GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=com.neoruaa.douyinxhs, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=0, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+10-21 16:50:17.480 I/GoogleInputMethodService( 1244): GoogleInputMethodService.updateDeviceLockedStatus():2248 repeatCheckTimes = 1, locked = false
+10-21 16:50:17.481 I/AndroidIME( 1244): InputBundleManager.loadActiveInputBundleId():450 loadActiveInputBundleId: und-Latn-x-password, password
+10-21 16:50:17.486 W/PackageConfigPersister(  572): App-specific configuration not found for packageName: com.neoruaa.douyinxhs and userId: 0
+10-21 16:50:17.494 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.503 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.510 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.516 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.521 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.530 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.539 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.546 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.555 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.562 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.569 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.576 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.581 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.588 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.593 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.600 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.605 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.613 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.620 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.626 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.632 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.639 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.644 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.655 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.664 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.668 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.674 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+10-21 16:50:17.676 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+10-21 16:50:17.677 D/InetDiagMessage(  572): Destroyed live tcp sockets for uids={99000} in 3ms
+10-21 16:50:17.678 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.684 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.687 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.698 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.701 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.710 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.714 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.723 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.729 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.736 W/ModuleManager( 1244): ModuleManager.loadModule():473 Module lpi is not available
+10-21 16:50:17.958 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:17.961 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:17.967 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:18.973 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:18.975 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:18.978 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:19.173 D/EGL_emulation( 5534): app_time_stats: avg=1704.81ms min=1704.81ms max=1704.81ms count=1
+10-21 16:50:19.498 D/ActivityManager(  572): freezing 5573 com.google.android.apps.messaging
+10-21 16:50:19.677 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+10-21 16:50:19.678 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+10-21 16:50:19.679 D/InetDiagMessage(  572): Destroyed live tcp sockets for uids={10162} in 3ms
+10-21 16:50:19.680 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+10-21 16:50:19.681 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+10-21 16:50:19.681 D/InetDiagMessage(  572): Destroyed live tcp sockets for uids={20162} in 2ms
+10-21 16:50:19.683 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+10-21 16:50:19.684 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+10-21 16:50:19.685 D/InetDiagMessage(  572): Destroyed live tcp sockets for uids={10142} in 2ms
+10-21 16:50:19.686 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+10-21 16:50:19.689 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+10-21 16:50:19.689 D/InetDiagMessage(  572): Destroyed live tcp sockets for uids={20142} in 4ms
+10-21 16:50:19.984 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:19.986 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:19.989 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:20.553 I/netd    (  377): tetherGetStats() -> {[]} <1.44ms>
+10-21 16:50:20.995 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:20.997 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:21.001 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:22.008 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:22.010 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:22.013 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:23.001 D/BoundBrokerSvc( 1544): onUnbind: Intent { act=com.google.android.gms.feedback.internal.IFeedbackService dat=chimera-action:/... cmp=com.google.android.gms/.chimera.GmsBoundBrokerService }
+10-21 16:50:23.017 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:23.019 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:23.021 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:23.155 W/gle.android.gms( 1544): ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~vBZKjf05Df3yQ9TX9_Oo7g==/com.neoruaa.douyinxhs-DZ-qKakg2G0YnBOaH6vcnQ==/base.apk' with 1 weak references
+10-21 16:50:23.155 W/gle.android.gms( 1544): ApkAssets: Deleting an ApkAssets object '<empty> and /product/app/CalendarGooglePrebuilt/CalendarGooglePrebuilt.apk' with 1 weak references
+10-21 16:50:24.028 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:24.029 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:24.033 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:25.038 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:25.040 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:25.044 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:25.413 I/VoiceInputManagerWrapper( 1244): VoiceInputManagerWrapper.shutdownVoiceInternal():140 shutdownVoiceInternal()
+10-21 16:50:25.775 I/BistoHotwordHelper( 1354): (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+10-21 16:50:26.049 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:26.051 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:26.054 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:26.967 D/ActivityManager(  572): freezing 1177 com.google.android.permissioncontroller
+10-21 16:50:26.971 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+10-21 16:50:26.972 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+10-21 16:50:26.973 D/InetDiagMessage(  572): Destroyed live tcp sockets for uids={10188} in 2ms
+10-21 16:50:27.059 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:27.061 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:27.063 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:28.069 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:28.071 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:28.076 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:29.082 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:29.084 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:29.088 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:30.094 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:30.096 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:30.100 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:31.105 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:31.107 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:31.111 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:32.117 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:32.119 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:32.123 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:33.026 D/ActivityManager(  572): freezing 1544 com.google.android.gms
+10-21 16:50:33.129 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:33.132 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:33.135 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:34.141 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:34.143 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:34.146 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:35.153 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:35.155 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:35.158 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:35.668 D/EGL_emulation(  805): app_time_stats: avg=35641.96ms min=35641.96ms max=35641.96ms count=1
+10-21 16:50:36.164 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:36.166 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:36.171 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:37.177 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:37.179 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:37.184 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:38.190 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:38.191 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:38.195 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:39.201 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:39.203 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:39.207 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:40.213 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:40.215 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:40.218 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:41.224 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:41.226 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:41.230 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:42.237 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:42.240 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:42.243 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:43.248 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:43.250 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:43.255 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:44.260 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:44.262 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:44.266 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:45.271 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:45.272 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:45.276 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:45.755 D/ActivityManager(  572): freezing 2893 com.android.keychain
+10-21 16:50:45.757 D/ActivityManager(  572): freezing 974 com.android.settings
+10-21 16:50:45.760 D/ActivityManager(  572): freezing 2600 com.google.android.settings.intelligence
+10-21 16:50:45.764 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET, states=14
+10-21 16:50:45.764 D/InetDiagMessage(  572): Destroyed 0 sockets, proto=IPPROTO_TCP, family=AF_INET6, states=14
+10-21 16:50:45.765 D/InetDiagMessage(  572): Destroyed live tcp sockets for uids={10140} in 1ms
+10-21 16:50:46.282 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:46.283 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:46.287 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:47.293 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:47.295 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:47.298 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:48.304 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:48.307 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:48.311 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:49.317 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:49.319 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:49.323 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:50.329 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:50.331 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:50.333 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:51.340 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:51.342 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:51.346 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:52.352 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:52.354 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:52.357 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:52.753 D/TelephonyManager(  572): requestModemActivityInfo: Sending result to app: ModemActivityInfo{ mTimestamp=2681325 mSleepTimeMs=0 mIdleTimeMs=2681286 mActivityStatsTechSpecificInfo=[{mRat=UNKNOWN,mFrequencyRange=UNKNOWN,mTxTimeMs[]=[0, 0, 0, 0, 0],mRxTimeMs=0}]}
+10-21 16:50:52.774 I/netd    (  377): tetherGetStats() -> {[]} <1.35ms>
+10-21 16:50:53.363 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:53.365 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:53.368 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:54.373 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:54.375 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:54.378 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:55.384 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:55.386 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:55.390 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:56.395 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:56.397 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:56.401 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:57.407 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:57.409 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:57.412 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:58.418 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:58.420 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:58.424 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:59.394 D/TrafficStats( 1024): tagSocket(104) with statsTag=0x20008100, statsUid=-1
+10-21 16:50:59.429 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:59.431 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:50:59.435 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:00.014 I/AiAiEcho( 1323): Predicting[0]:  [CONTEXT sampling_count=5 ]
+10-21 16:51:00.015 I/AiAiEcho( 1323): EchoTargets: 
+10-21 16:51:00.015 I/AiAiEcho( 1323): Filtered by AiAi flag check: 
+10-21 16:51:00.015 I/AiAiEcho( 1323): [CONTEXT ratelimit_period="10 SECONDS" ]
+10-21 16:51:00.016 I/AiAiEcho( 1323): Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+10-21 16:51:00.017 I/AiAiEcho( 1323): #remoteViewsTwiddler: feature disabled.
+10-21 16:51:00.018 I/AiAiEcho( 1323): Predicting[0]:  [CONTEXT sampling_count=5 ]
+10-21 16:51:00.018 I/AiAiEcho( 1323): EchoTargets: 
+10-21 16:51:00.018 I/AiAiEcho( 1323): Filtered by AiAi flag check: 
+10-21 16:51:00.018 I/AiAiEcho( 1323): [CONTEXT ratelimit_period="10 SECONDS" ]
+10-21 16:51:00.019 I/AiAiEcho( 1323): Ranked targets strategy: SORT, count: 0, ranking metadata:  [CONTEXT ratelimit_period="10 SECONDS" ]
+10-21 16:51:00.020 I/AiAiEcho( 1323): #remoteViewsTwiddler: feature disabled.
+10-21 16:51:00.021 I/AiAiEcho( 1323): #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+10-21 16:51:00.023 I/AiAiEcho( 1323): #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+10-21 16:51:00.025 D/SsBaseTemplateCard( 1081): No text view can be set up
+10-21 16:51:00.025 D/SsBaseTemplateCard( 1081): Passed-in item info is null
+10-21 16:51:00.026 D/SsBaseTemplateCard( 1081): Passed-in item info is null
+10-21 16:51:00.026 D/SsBaseTemplateCard( 1081): Passed-in item info is null
+10-21 16:51:00.028 I/SsBaseTemplateCard( 1081): Secondary card pane is null
+10-21 16:51:00.034 W/PageIndicator(  805): Total number of pages invalid: 0. Assuming 1 page.
+10-21 16:51:00.052 D/EGL_emulation(  805): app_time_stats: avg=24383.04ms min=24383.04ms max=24383.04ms count=1
+10-21 16:51:00.442 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:00.444 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:00.447 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:01.453 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:01.455 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:01.459 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:02.464 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:02.466 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:02.470 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:03.476 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:03.478 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:03.482 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:04.090 I/adbd    (  458): host-90: read thread spawning
+10-21 16:51:04.091 I/adbd    (  458): host-90: write thread spawning
+10-21 16:51:04.092 I/adbd    (  458): host-90: already offline
+10-21 16:51:04.092 I/adbd    (  458): authentication not required
+10-21 16:51:04.237 I/logd    (    0): logdr: UID=2000 GID=2000 PID=5650 n tail=0 logMask=99 pid=0 start=0ns deadline=0ns
+10-21 16:51:04.488 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:04.490 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:04.494 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:05.500 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:05.503 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:05.507 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:05.617 D/EGL_emulation(  805): app_time_stats: avg=5564.05ms min=5564.05ms max=5564.05ms count=1
+10-21 16:51:06.513 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:06.514 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:06.518 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:07.525 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:07.527 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:07.530 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:08.536 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:08.538 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:08.543 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:09.550 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:09.552 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:09.555 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:10.561 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:10.563 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:10.566 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:11.572 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:11.574 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:11.597 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:12.603 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:12.605 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:12.608 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:13.615 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:13.617 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:13.620 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:14.625 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:14.626 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:14.629 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:15.633 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:15.636 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:15.639 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:16.645 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:16.647 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:16.651 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:17.658 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:17.660 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:17.664 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:18.671 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:18.672 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:18.676 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:19.682 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:19.683 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:19.686 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:20.693 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:20.694 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:20.699 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:21.706 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:21.708 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:21.711 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:22.718 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:22.720 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:22.724 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:23.730 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:23.731 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:23.735 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:24.742 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:24.744 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:24.748 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:25.753 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:25.755 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:25.759 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:25.772 I/BistoHotwordHelper( 1354): (REDACTED) getHotwordActive::active query: %s, watch: %s, devices connected: %s
+10-21 16:51:26.764 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:26.767 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:26.771 W/BestClock(  572): java.time.DateTimeException: Missing network time fix
+10-21 16:51:27.427 I/adbd    (  458): host-92: read thread spawning
+10-21 16:51:27.427 I/adbd    (  458): host-92: write thread spawning
+10-21 16:51:27.429 I/adbd    (  458): host-92: already offline
+10-21 16:51:27.429 I/adbd    (  458): authentication not required
